@@ -1,0 +1,11 @@
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\bin\Debug\net8.0\Fulllibraryapp.Domain.deps.json
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\bin\Debug\net8.0\Fulllibraryapp.Domain.dll
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\bin\Debug\net8.0\Fulllibraryapp.Domain.pdb
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.AssemblyInfoInputs.cache
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.AssemblyInfo.cs
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.dll
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\refint\Fulllibraryapp.Domain.dll
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\Fulllibraryapp.Domain.pdb
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Domain\obj\Debug\net8.0\ref\Fulllibraryapp.Domain.dll

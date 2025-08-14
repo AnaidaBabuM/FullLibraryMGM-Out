@@ -1,0 +1,35 @@
+@model Fulllibraryapp.Domain.Entities.Loan
+
+@{
+    ViewData["Title"] = "Loan History";
+}
+
+<h2>Loan History</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Loan ID</th>
+            <th>Book ID</th>
+            <th>Member ID</th>
+            <th>Loan Date</th>
+            <th>Return Date</th>
+            <th>Due Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var loan in Model)
+        {
+            <tr>
+                <td>@loan.LoanID</td>
+                <td>@loan.BookID</td>
+                <td>@loan.MemberID</td>
+                <td>@loan.LoanDate.ToString("yyyy-MM-dd")</td>
+                <td>@loan.ReturnDate?.ToString("yyyy-MM-dd")</td>
+                <td>@loan.DueDate.ToString("yyyy-MM-dd")</td>
+                <td>@loan.Status</td>
+            </tr>
+        }
+    </tbody>
+</table>

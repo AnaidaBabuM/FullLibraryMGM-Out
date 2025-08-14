@@ -1,0 +1,5 @@
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Application\obj\Debug\net8.0\Fulllibraryapp.Application.csproj.AssemblyReference.cache
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Application\obj\Debug\net8.0\Fulllibraryapp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Application\obj\Debug\net8.0\Fulllibraryapp.Application.AssemblyInfoInputs.cache
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Application\obj\Debug\net8.0\Fulllibraryapp.Application.AssemblyInfo.cs
+C:\Users\281501\Desktop\asp_classic_to_DotnetCore-main\asp_classic_to_DotnetCore-main\backend\Fulllibraryapp\Application\obj\Debug\net8.0\Fulllibraryapp.Application.csproj.CoreCompileInputs.cache
